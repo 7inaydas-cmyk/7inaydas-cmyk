@@ -40,6 +40,25 @@ rather than trusting the files it was handed. That last part came from a real de
 earlier verifier accepted a package whose findings had been fabricated, so it was rewritten
 to fail closed.
 
+### What is actually in the repositories
+
+Six gates run on every push to `zovark-architecture`, and a red one blocks the merge.
+
+One of them, `scripts/check_claim_provenance.py`, refuses any number with a unit sitting next
+to a word like latency or throughput unless a tag says who measured it, how, and when. An
+unsourced performance figure fails the build.
+
+Another, in `zovark-runtime`, rejects the words "all", "full", "unbounded" and "unlimited"
+inside a contract schema. Each one is a promise of unbounded retrieval, and a contract that
+makes that promise cannot be honoured.
+
+A third reads this README's sibling and blocks a list of legal and certification phrases the
+project has not earned. It once failed my own edit for quoting two of the blocked phrases as
+examples.
+
+The model boundary is worth stating plainly. Model calls happen at record time only. Replay
+never calls a model, and model output is recorded evidence rather than verdict authority.
+
 ### The part I would want a reviewer to look at
 
 Not the pipeline. The gates.
