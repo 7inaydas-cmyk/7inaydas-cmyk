@@ -40,6 +40,16 @@ rather than trusting the files it was handed. That last part came from a real de
 earlier verifier accepted a package whose findings had been fabricated, so it was rewritten
 to fail closed.
 
+### Who writes the code
+
+AI coding agents write it. I direct them, I make the architecture and tooling calls, and I
+review what comes back.
+
+That is not a disclaimer. It is the reason the gates below exist. **ReviewOps** is a
+zero-dependency pull request gate that blocks a merge when a claim in the diff overstates what
+the code does. I do not take an agent's word for what it built, and the repositories are set up
+so nobody has to take mine either.
+
 ### What is actually in the repositories
 
 Six gates run on every push to `zovark-architecture`, and a red one blocks the merge.
