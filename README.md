@@ -42,8 +42,9 @@ to fail closed.
 
 ### Who writes the code
 
-AI coding agents write it. I direct them, I make the architecture and tooling calls, and I
-review what comes back.
+Every line of code here is written by AI models. One set of models builds each change, and
+others review and judge it against tests and gates before it lands. I decide what gets built
+and settle the questions the reviews raise.
 
 That is not a disclaimer. It is the reason the gates below exist. **ReviewOps** is a
 zero-dependency pull request gate that blocks a merge when a claim in the diff overstates what
