@@ -1,8 +1,9 @@
 ## Vinay Das
 
-Bengaluru, India. Thirteen years in front of enterprise customers, building and defending
-infrastructure at Mercedes-Benz, Daimler and EMC. Since January 2026 I have been building
-**Zovark** full time.
+Bengaluru, India. Ten years in front of enterprise customers, building and defending
+infrastructure at Mercedes-Benz, Daimler and EMC. From January to September 2026 I built
+**Zovark** full time. It didn't raise funding, so I closed it and left the code public here.
+I now build my own product.
 
 ### Zovark
 
@@ -13,7 +14,7 @@ evidence behind the decision, the verdict and the rule that derived it, the appr
 and a proof package that replays later and can be checked byte for byte. EDR detects. AI
 investigates. The security team approves. Zovark proves what happened.
 
-**Where it actually stands:** pre-revenue, not launched, no users. The deterministic proof
+**Where it stands:** closed in September 2026. It never launched and had no users. The deterministic proof
 path is built and runs. The wider architecture is designed and written down rather than
 built, and the repository labels which is which instead of blurring the two.
 
